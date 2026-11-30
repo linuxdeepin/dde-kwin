@@ -9,6 +9,7 @@ Homepage: https://github.com/linuxdeepin/dde-kwin
 
 Package: dde-kwin
 Architecture: any
+Pre-Depends: kwin-data (>= 4:6.1.64)
 Depends: ${misc:Depends},
  kwin-x11 (>= 4:6.1.0)
 Breaks: deepin-kwin-data (<< 4:6.0.0~),
